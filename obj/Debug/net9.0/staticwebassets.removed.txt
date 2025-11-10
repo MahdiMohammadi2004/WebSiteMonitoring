@@ -1,0 +1,3 @@
+C:\Users\PC\Desktop\WebSiteMonitoring\WebSiteMonitoring\wwwroot\js\dashboard-index.js
+C:\Users\PC\Desktop\WebSiteMonitoring\WebSiteMonitoring\wwwroot\js\dashboard-reports.js
+C:\Users\PC\Desktop\WebSiteMonitoring\WebSiteMonitoring\wwwroot\js\dashboard-sites.js

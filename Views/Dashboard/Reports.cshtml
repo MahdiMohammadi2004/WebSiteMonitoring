@@ -1,0 +1,82 @@
+﻿<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>گزارش‌گیری</title>
+    <!-- فونت فارسی -->
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" />
+    <!-- CSS -->
+    <link rel="stylesheet" href="~/css/reports.css" />
+</head>
+<body>
+    <div class="container">
+        <!-- هدر -->
+        <header class="header">
+            <div class="header-content">
+                <div class="title-group">
+                    <h1>گزارش‌گیری نتایج پایش</h1>
+                    <p class="subtitle">فیلتر بر اساس سایت، تاریخ و وضعیت</p>
+                </div>
+                <div class="actions-header">
+                    <a href="/dashboard" class="btn btn-secondary">بازگشت به داشبورد</a>
+                </div>
+            </div>
+        </header>
+
+        <!-- فرم فیلتر -->
+        <div class="filter-container">
+            <div class="filter-form">
+                <div class="form-group">
+                    <label for="filterSite">سایت</label>
+                    <select id="filterSite"></select>
+                </div>
+                <div class="form-group">
+                    <label for="fromShamsi">از تاریخ (شمسی)</label>
+                    <input type="text" id="fromShamsi" placeholder="مثال: 1404/08/01" />
+                </div>
+                <div class="form-group">
+                    <label for="toShamsi">تا تاریخ (شمسی)</label>
+                    <input type="text" id="toShamsi" placeholder="مثال: 1404/08/18" />
+                </div>
+                <div class="form-group">
+                    <label for="filterStatus">وضعیت</label>
+                    <select id="filterStatus">
+                        <option value="">همه وضعیت‌ها</option>
+                        <option value="Success">موفق</option>
+                        <option value="HttpError">خطای HTTP</option>
+                        <option value="Timeout">تایم‌اوت</option>
+                        <option value="DnsError">خطای DNS</option>
+                        <option value="Error">خطای عمومی</option>
+                    </select>
+                </div>
+            </div>
+            <div class="filter-actions">
+                <button id="applyFilter" class="btn btn-primary">اعمال فیلتر</button>
+                <button id="clearFilter" class="btn btn-secondary">پاک کردن</button>
+            </div>
+        </div>
+
+        <!-- جدول نتایج -->
+        <div class="table-container">
+            <table class="results-table">
+                <thead>
+                    <tr>
+                        <th>سایت</th>
+                        <th>تاریخ و ساعت</th>
+                        <th>وضعیت</th>
+                        <th>زمان پاسخ (ms)</th>
+                        <th>کد HTTP</th>
+                    </tr>
+                </thead>
+                <tbody id="resultsBody">
+                    <tr><td colspan="5" class="loading-text">لطفاً فیلتر را اعمال کنید</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- JS -->
+    <script src="~/js/reports.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+﻿{
+  "profiles": {
+    "YourProjectName": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "launchUrl": "http://localhost:5003",
+      "applicationUrl": "http://localhost:5003",
+      "environmentVariables": {
+        "ASPNETCORE_PRODUCTION": "Production"
+      }
+    }
+  }
+}
