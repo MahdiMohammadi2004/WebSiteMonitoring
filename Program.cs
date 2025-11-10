@@ -9,7 +9,6 @@ using WebSiteMonitoring.Services.WebsiteService;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Services
 builder.Services.AddControllers();
 builder.Services.AddControllersWithViews();
 builder.Services.AddEndpointsApiExplorer();
@@ -23,7 +22,7 @@ builder.Services.AddDbContext<WebSiteMonitoring_DbContext>(options =>
 
 builder.Services.AddHttpClient("MonitorClient", client =>
 {
-    client.Timeout = Timeout.InfiniteTimeSpan; // مهم: HttpClient خودش Timeout نداشته باشه
+    client.Timeout = Timeout.InfiniteTimeSpan; 
 });
 builder.Services.AddScoped<IWebsiteService, WebsiteService>();
 builder.Services.AddScoped<IReportService, ReportService>();
@@ -39,12 +38,11 @@ var app = builder.Build();
 app.UseHttpsRedirection();
 app.UseStaticFiles();
 app.UseRouting();
-// Swagger در Development + ریدایرکت خودکار به /
 app.UseSwagger();
 app.UseSwaggerUI(c =>
 {
     c.SwaggerEndpoint("/swagger/v1/swagger.json", "WebSiteMonitoring API v1");
-    c.RoutePrefix = string.Empty; // <--- این خط: Swagger در روت اصلی
+    c.RoutePrefix = string.Empty;
 });
 app.UseAuthorization();
 

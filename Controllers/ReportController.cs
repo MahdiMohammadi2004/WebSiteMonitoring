@@ -41,7 +41,6 @@ public class ReportController : ControllerBase
                 return StatusCode(400, new ApiResponse { Message = "تاریخ وارد شده نامعتبر است. فرمت: 1404/08/18", Data = null });
             }
 
-            // اعتبارسنجی وضعیت — فقط وضعیت‌های معتبر
             if (!string.IsNullOrWhiteSpace(status))
             {
                 var validStatuses = new[] { "Success", "HttpError", "Timeout", "DnsError", "Error" };

@@ -1,5 +1,4 @@
-﻿// Services/IWebsiteService.cs
-using WebSiteMonitoring.Models;
+﻿using WebSiteMonitoring.Models;
 using WebSiteMonitoring.Models.WebSite;
 
 namespace WebSiteMonitoring.Services;

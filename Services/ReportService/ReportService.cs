@@ -38,7 +38,6 @@ public class ReportService : IReportService
 
     public async Task<ResultModel> GetUptimePercentageAsync(int websiteId, int days = 7)
     {
-        // چک کن سایت وجود داره؟
         var websiteExists = await _context.Websites.AnyAsync(w => w.Id == websiteId && w.IsActive);
         if (!websiteExists)
         {
@@ -54,7 +53,7 @@ public class ReportService : IReportService
 
         if (total == 0)
         {
-            return new ResultModel(true, "100.00"); // هیچ پایشی نبوده
+            return new ResultModel(true, "100.00");
 
         }
 

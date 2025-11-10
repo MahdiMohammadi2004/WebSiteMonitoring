@@ -171,9 +171,10 @@ C:\Users\PC\Desktop\WebSiteMonitoring\WebSiteMonitoring\bin\Debug\net9.0\AutoMap
 C:\Users\PC\Desktop\WebSiteMonitoring\WebSiteMonitoring\bin\Debug\net9.0\WebSiteMonitoring.staticwebassets.runtime.json
 C:\Users\PC\Desktop\WebSiteMonitoring\WebSiteMonitoring\obj\Debug\net9.0\WebSiteMonitoring.RazorAssemblyInfo.cache
 C:\Users\PC\Desktop\WebSiteMonitoring\WebSiteMonitoring\obj\Debug\net9.0\WebSiteMonitoring.RazorAssemblyInfo.cs
-C:\Users\PC\Desktop\WebSiteMonitoring\WebSiteMonitoring\obj\Debug\net9.0\compressed\nb36lsrf49-cyjrjk11gu.gz
-C:\Users\PC\Desktop\WebSiteMonitoring\WebSiteMonitoring\obj\Debug\net9.0\compressed\ljo3h12qzr-232ovcrn3d.gz
 C:\Users\PC\Desktop\WebSiteMonitoring\WebSiteMonitoring\obj\Debug\net9.0\compressed\lg3i6epekt-fu30wtrlp7.gz
-C:\Users\PC\Desktop\WebSiteMonitoring\WebSiteMonitoring\obj\Debug\net9.0\compressed\5gd5o9fdga-4y6w5f3vqz.gz
-C:\Users\PC\Desktop\WebSiteMonitoring\WebSiteMonitoring\obj\Debug\net9.0\compressed\8j7a9aas0f-d4cyc0oz7h.gz
 C:\Users\PC\Desktop\WebSiteMonitoring\WebSiteMonitoring\obj\Debug\net9.0\compressed\mmytrhztt3-0h8led3p5l.gz
+C:\Users\PC\Desktop\WebSiteMonitoring\WebSiteMonitoring\obj\Debug\net9.0\WebSiteMonitoring.sourcelink.json
+C:\Users\PC\Desktop\WebSiteMonitoring\WebSiteMonitoring\obj\Debug\net9.0\compressed\nb36lsrf49-j6tr161dvn.gz
+C:\Users\PC\Desktop\WebSiteMonitoring\WebSiteMonitoring\obj\Debug\net9.0\compressed\8j7a9aas0f-jmyt86h836.gz
+C:\Users\PC\Desktop\WebSiteMonitoring\WebSiteMonitoring\obj\Debug\net9.0\compressed\5gd5o9fdga-d1vxtknsq9.gz
+C:\Users\PC\Desktop\WebSiteMonitoring\WebSiteMonitoring\obj\Debug\net9.0\compressed\ljo3h12qzr-8y4hbm941i.gz

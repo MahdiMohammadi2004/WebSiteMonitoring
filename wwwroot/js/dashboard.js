@@ -1,5 +1,4 @@
-﻿// wwwroot/js/dashboard-index.js
-document.addEventListener('DOMContentLoaded', async () => {
+﻿document.addEventListener('DOMContentLoaded', async () => {
     await loadSummaryFromExistingApis();
     await loadUptimeChart();
     await loadHighErrorSites();
@@ -67,37 +66,31 @@ function getTodayShamsiString() {
 
 async function loadUptimeChart() {
     try {
-        // محاسبه تاریخ ۷ روز قبل (میلادی)
         const today = new Date();
         const sevenDaysAgo = new Date(today);
         sevenDaysAgo.setDate(today.getDate() - 7);
 
-        // تبدیل به شمسی (فرمت: 1404/08/01)
         const fromShamsi = toShamsiDateOnly(sevenDaysAgo.toISOString());
 
-        // فراخوانی API با fromShamsi
         const res = await fetch(`/Report/GetResults?fromShamsi=${fromShamsi}`);
         if (!res.ok) throw new Error('خطا در دریافت نتایج');
         const response = await res.json();
         const results = response.data;
 
-        // گروه‌بندی بر اساس تاریخ شمسی
         const daily = {};
         results.forEach(r => {
-            const date = r.checkedAtShamsi.split(' ')[0]; // فقط تاریخ
+            const date = r.checkedAtShamsi.split(' ')[0];
             if (!daily[date]) daily[date] = { total: 0, success: 0 };
             daily[date].total++;
             if (r.status === 'Success') daily[date].success++;
         });
 
-        // مرتب‌سازی تاریخ‌ها
         const labels = Object.keys(daily).sort();
         const data = labels.map(date => {
             const uptime = (daily[date].success / daily[date].total * 100).toFixed(1);
             return uptime;
         });
 
-        // رسم نمودار
         new Chart(document.getElementById('uptimeChart'), {
             type: 'line',
             data: {
@@ -132,7 +125,6 @@ async function loadUptimeChart() {
             '<p class="loading-text">خطا در بارگذاری نمودار</p>';
     }
 }
-// فقط این بخش تغییر کرد: lastError → شمسی
 async function loadHighErrorSites() {
     try {
         const res = await fetch('/Report/GetHighErrorWebsites?days=7&minErrors=3');
@@ -166,7 +158,6 @@ async function loadHighErrorSites() {
     }
 }
 
-// تبدیل تاریخ میلادی (UTC) به شمسی — فقط تاریخ
 function toShamsiDateOnly(utcString) {
     const date = new Date(utcString);
     const persian = new Intl.DateTimeFormat('fa-IR-u-nu-latn', {

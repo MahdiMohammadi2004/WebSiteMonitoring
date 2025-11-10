@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WebSiteMonitoring")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+aaf4cedc970fbbc06afc31acf21a5d3512efb877")]
 [assembly: System.Reflection.AssemblyProductAttribute("WebSiteMonitoring")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WebSiteMonitoring")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,5 +1,4 @@
-﻿// Background/WebsiteMonitorService.cs
-using Microsoft.Extensions.DependencyInjection;
+﻿using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using System.Diagnostics;
 using WebSiteMonitoring.Data;
@@ -23,7 +22,6 @@ public class WebsiteMonitorService : IHostedService, IDisposable
 
     public Task StartAsync(CancellationToken cancellationToken)
     {
-        // هر ۱ دقیقه یکبار اجرا می‌شه
         _timer = new Timer(DoWork, null, TimeSpan.Zero, TimeSpan.FromSeconds(15));
         return Task.CompletedTask;
     }
@@ -40,11 +38,9 @@ public class WebsiteMonitorService : IHostedService, IDisposable
 
         foreach (var site in activeSites)
         {
-            // زمان آخرین چک
-            var lastChecked = site.LastChecked ?? now.AddHours(-1); // اگر null بود، فرض کن قبلاً چک شده
+            var lastChecked = site.LastChecked ?? now.AddHours(-1); 
             var minutesSinceLastCheck = (now - lastChecked).TotalMinutes;
 
-            // آیا نوبت چک کردن رسیده؟
             if (minutesSinceLastCheck >= site.CheckIntervalMinutes)
             {
                 tasks.Add(Task.Run(async () =>
@@ -63,7 +59,7 @@ public class WebsiteMonitorService : IHostedService, IDisposable
             foreach (var (site, result) in results)
             {
                 dbContext.Results.Add(result);
-                site.LastChecked = now; // آپدیت زمان آخرین چک
+                site.LastChecked = now; 
             }
             await dbContext.SaveChangesAsync();
         }

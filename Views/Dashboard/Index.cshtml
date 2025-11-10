@@ -5,15 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>داشبورد پایش سایت</title>
 
-    <!-- فونت فارسی -->
     <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" />
-
-    <!-- CSS -->
     <link rel="stylesheet" href="~/css/dashboard.css" />
 </head>
 <body>
     <div class="container">
-        <!-- دکمه‌ها بالای صفحه -->
         <header class="header">
             <div class="header-content">
                 <div class="title-group">
@@ -27,7 +23,6 @@
             </div>
         </header>
 
-        <!-- کارت‌های خلاصه -->
         <div class="stats-grid" id="statsGrid">
             <div class="stat-card loading">
                 <h3>کل سایت‌ها</h3>
@@ -47,13 +42,11 @@
             </div>
         </div>
 
-        <!-- نمودار آپتایم ۷ روزه -->
         <div class="chart-container">
             <h2>آپتایم ۷ روز گذشته</h2>
             <canvas id="uptimeChart"></canvas>
         </div>
 
-        <!-- سایت‌های پرخطا -->
         <div class="error-sites">
             <h2>سایت‌های پرخطا</h2>
             <div id="errorSitesList" class="error-list">
@@ -62,9 +55,7 @@
         </div>
     </div>
 
-    <!-- Chart.js -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-    <!-- JS اصلی -->
     <script src="~/js/dashboard.js"></script>
 </body>
 </html>
